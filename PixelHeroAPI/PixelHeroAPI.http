@@ -1,0 +1,6 @@
+@PixelHeroAPI_HostAddress = http://localhost:5116
+
+GET {{PixelHeroAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
